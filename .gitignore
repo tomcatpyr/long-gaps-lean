@@ -1,0 +1,11 @@
+/.lake/
+/.checks/
+/lake-manifest.json
+*.olean
+*.ilean
+*.olean.*
+*.log
+__pycache__/
+*.pyc
+.env
+local.env
